@@ -1,0 +1,17 @@
+{
+  "domain": "chameleon",
+  "name": "Chameleon Smart Home",
+  "version": "3.4.0",
+  "config_flow": true,
+  "documentation": "https://github.com/brop001/ha-chameleon",
+  "requirements": [],
+  "codeowners": [
+    "@brop001"
+  ],
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "dependencies": [
+    "webhook"
+  ],
+  "issue_tracker": "https://github.com/brop001/ha-chameleon/issues"
+}
